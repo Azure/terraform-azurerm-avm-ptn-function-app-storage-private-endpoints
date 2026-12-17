@@ -6,8 +6,13 @@ This deploys the pattern module in its simplest form.
 
 ```hcl
 module "regions" {
-  source  = "Azure/regions/azurerm"
-  version = "= 0.3.0"
+  source  = "Azure/avm-utl-regions/azurerm"
+  version = "0.15.0"
+
+  location         = "eastus"
+  enable_telemetry = var.enable_telemetry
+  is_recommended   = true
+  use_cached_data  = true
 }
 
 resource "random_integer" "region_index" {
@@ -500,9 +505,9 @@ Version: 0.1.0
 
 ### <a name="module_regions"></a> [regions](#module\_regions)
 
-Source: Azure/regions/azurerm
+Source: Azure/avm-utl-regions/azurerm
 
-Version: = 0.3.0
+Version: 0.15.0
 
 ### <a name="module_test"></a> [test](#module\_test)
 
