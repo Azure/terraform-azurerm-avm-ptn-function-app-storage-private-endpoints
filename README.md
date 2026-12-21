@@ -2645,43 +2645,43 @@ The following Modules are called:
 
 Source: Azure/avm-res-insights-component/azurerm
 
-Version: 0.4.0
+Version: 0.5.0
 
 ### <a name="module_custom_domain_binding"></a> [custom\_domain\_binding](#module\_custom\_domain\_binding)
 
 Source: Azure/avm-res-web-site/azurerm//modules/hostname_binding
 
-Version: 0.24.1
+Version: 0.25.1
 
 ### <a name="module_custom_domain_certificate"></a> [custom\_domain\_certificate](#module\_custom\_domain\_certificate)
 
 Source: Azure/avm-res-web-site/azurerm//modules/certificate
 
-Version: 0.24.1
+Version: 0.25.1
 
 ### <a name="module_function_app"></a> [function\_app](#module\_function\_app)
 
 Source: Azure/avm-res-web-site/azurerm
 
-Version: 0.24.1
+Version: 0.25.1
 
 ### <a name="module_private_dns_zone"></a> [private\_dns\_zone](#module\_private\_dns\_zone)
 
 Source: Azure/avm-res-network-privatednszone/azurerm
 
-Version: 0.3.4
+Version: 0.6.0
 
 ### <a name="module_service_plan"></a> [service\_plan](#module\_service\_plan)
 
 Source: Azure/avm-res-web-serverfarm/azurerm
 
-Version: 0.8.0
+Version: 2.1.0
 
 ### <a name="module_storage_account"></a> [storage\_account](#module\_storage\_account)
 
 Source: Azure/avm-res-storage-storageaccount/azurerm
 
-Version: 0.6.7
+Version: 0.11.2
 
 <!-- markdownlint-disable-next-line MD041 -->
 ## Data Collection
